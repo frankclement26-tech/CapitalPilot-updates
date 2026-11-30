@@ -1,7 +1,7 @@
 {
-  "version": "1.0.183",
-  "notes": "CapitalPilot 1.0.183 — mise à jour publiée depuis la version validée.",
-  "package_url": "https://github.com/frankclement26-tech/CapitalPilot-updates/releases/download/v1.0.183/CapitalPilot-1.0.183-amd64.deb",
-  "sha256": "ae251699c6084425cdcef89c059afa10f8e81276a6593e08d70f3fba75f09ae2",
+  "version": "1.0.184",
+  "notes": "CapitalPilot 1.0.184 — mise à jour publiée depuis la version validée.",
+  "package_url": "https://github.com/frankclement26-tech/CapitalPilot-updates/releases/download/v1.0.184/CapitalPilot-1.0.184-amd64.deb",
+  "sha256": "376d83d67040d6cb96d80333bd397bf3ad6d91ccdf64f5ed20c64c677a247fd2",
   "package_path": null
 }
